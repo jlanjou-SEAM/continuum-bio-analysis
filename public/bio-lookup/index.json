@@ -1,7 +1,7 @@
 {
   "schema": "SEAM_BIO_LOOKUP_V1",
-  "generated_utc": "2026-11-29T20:42:36.280625+00:00",
-  "source_revision": "1135a5207f6a0cb880becb31faec3a772a9522c3",
+  "generated_utc": "2026-11-30T08:44:23.937989+00:00",
+  "source_revision": "28f16148f2f68ab039b17fcb89101ffb4ba0b5a6",
   "reference_mode": "retained_locked_snapshot",
   "batch_mode": "independent_compound_runs",
   "cases": [
